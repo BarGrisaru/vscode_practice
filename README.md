@@ -1,3 +1,5 @@
 # vscode_practice
-My first R and Python scripts on my computer.
-New line
+## The **files** it contains:
+- first.R
+- hello.py
+- example.md 
